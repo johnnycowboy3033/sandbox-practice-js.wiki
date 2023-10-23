@@ -13,5 +13,5 @@ Form Feed
 Carriage Return                         
 Tab                         
 Vertical Tab                         
-Octal Number             
+Octal Number                                     
 Hexa Decimal Number                                     
