@@ -5,8 +5,9 @@ Includes
 Index Of   
 Is Array  
 Join       
-Last Index Of  
-Reverse  
-Slice     
-Splice     
-To String Value Of    
+Last Index Of         
+Reverse         
+Slice            
+Splice              
+To String               
+Value Of           
