@@ -1,9 +1,10 @@
 Concatenate        
 Copy Within    
-Fill Includes    
+Fill            
+Includes    
 Index Of   
 Is Array  
-Join.  
+Join       
 Last Index Of  
 Reverse.  
 Slice     
