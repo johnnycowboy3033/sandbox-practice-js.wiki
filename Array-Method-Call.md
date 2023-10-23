@@ -6,7 +6,7 @@ Index Of
 Is Array  
 Join       
 Last Index Of  
-Reverse.  
+Reverse  
 Slice     
 Splice     
 To String Value Of    
