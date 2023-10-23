@@ -8,4 +8,5 @@
 [Function-Call](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Array-Function-Call)   
 ***
 
-# String       
+# String  
+[Method-Cal](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Method-Call)     
