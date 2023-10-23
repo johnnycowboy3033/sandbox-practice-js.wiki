@@ -14,5 +14,5 @@
 ***
 
 # Regular Expressions
-[Object](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Object)
-[RegExpr Class](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-RegExpr-Class) 
+[Object](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Object)            
+[RegExpr Class](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-RegExpr-Class)             
