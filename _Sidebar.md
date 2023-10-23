@@ -9,4 +9,9 @@
 ***
 
 # String  
-[Method-Cal](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Method-Call)     
+[Method-Cal](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Method-Call)  
+[Search-Call](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Search-Call)   
+***
+
+# Regular Expressions
+ 
