@@ -10,6 +10,6 @@
 | 8  |Last Index Of      | Result Number     |         
 | 9  |Reverse            | Result Array      |         
 | 10 |Slice              | Result Array      |             
-| 11 |Splice             | |            
-| 12 |To String          | |               
+| 11 |Splice             | Change Array      |            
+| 12 |To String          | Result String     |               
 | 13 |Value Of           | |           
