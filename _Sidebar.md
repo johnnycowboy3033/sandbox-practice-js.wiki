@@ -4,7 +4,7 @@
 
 # Array
 [Method Call](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Array-Method-Call)            
-[Iterator](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Array-Iterator)  
+[Data Structures](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Array-Data-Structures)  
 [Function-Call](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Array-Function-Call)   
 ***
 
