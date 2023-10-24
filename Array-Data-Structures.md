@@ -3,10 +3,10 @@
 | 1  | Entries           | Empty Array       |        
 | 2  | For Each          | Empty Array       |                  
 | 3  | Keys              | Empty Array       |       
-| 4  | Map               ||         
-| 5  | Pop               ||       
-| 6  | Prototype         ||      
-| 7  | Push              ||       
-| 8  | Shift             ||       
-| 9  | Sort              ||      
-| 10 | Unshift           ||         
+| 4  | Map               | Empty Array       |         
+| 5  | Pop               | Result String     |       
+| 6  | Prototype         | Change Array      |      
+| 7  | Push              | Change Array      |       
+| 8  | Shift             | Result String     |       
+| 9  | Sort              | Change Array      |      
+| 10 | Unshift           | Change Array      |         
