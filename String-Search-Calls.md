@@ -1,6 +1,6 @@
 |    | Method Name            | Result Type       |
 | -- | ---------------------- | ----------------- |
-| 1  | Ends With              |  Result String    |
+| 1  | Ends With              |  Result Boolean   |
 | 2  | Includes               |  Result String    |          
 | 3  | Last Index Of          |  Result String    |           
 | 4  | Match                  |  Result String    |    
