@@ -1,7 +1,7 @@
 |    | Method Name            | Result Type       |
 | -- | ---------------------- | ----------------- |
 | 1  | Character At           | Result String     |             
-| 2  | Character Code At      | Result String     |                
+| 2  | Character Code At      | Result Number     |                
 | 3  | Concatenate            | Result String     |       
 | 4  | From Character Code    | Result String     |           
 | 5  | Length                 | Result String     |            
