@@ -1,8 +1,8 @@
 |    | Method Name       | Result Type       |
 | -- | ----------------- | ----------------- |
 | 1  | Entries           | Empty Array       |        
-| 2  | For Each          ||                  
-| 3  | Keys              ||       
+| 2  | For Each          | Empty Array       |                  
+| 3  | Keys              | Empty Array       |       
 | 4  | Map               ||         
 | 5  | Pop               ||       
 | 6  | Prototype         ||      
