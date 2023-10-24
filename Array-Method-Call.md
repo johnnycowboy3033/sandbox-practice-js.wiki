@@ -12,4 +12,4 @@
 | 10 |Slice              | Result Array      |             
 | 11 |Splice             | Change Array      |            
 | 12 |To String          | Result String     |               
-| 13 |Value Of           | |           
+| 13 |Value Of           | Result Array      |           
