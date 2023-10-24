@@ -1,6 +1,6 @@
 |    | Method Name       | Result Type       |
 | -- | ----------------- | ----------------- |
-| 1  | Entries           ||        
+| 1  | Entries           | Empty Array       |        
 | 2  | For Each          ||                  
 | 3  | Keys              ||       
 | 4  | Map               ||         
