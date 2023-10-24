@@ -9,7 +9,7 @@
 ***
 
 # String  
-[Method Cals](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Method-Calls)  
+[Method Calls](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Method-Calls)  
 [Search Calls](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/String-Search-Calls)   
 ***
 
