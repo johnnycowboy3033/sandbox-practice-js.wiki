@@ -1,10 +1,12 @@
-Entries          
-For Each                 
-Keys          
-Map           
-Pop           
-Prototype          
-Push           
-Shift           
-Sort          
-Unshift           
+|    | Method Name       | Result Type       |
+| -- | ----------------- | ----------------- |
+| 1  | Entries           ||        
+| 2  | For Each          ||                  
+| 3  | Keys              ||       
+| 4  | Map               ||         
+| 5  | Pop               ||       
+| 6  | Prototype         ||      
+| 7  | Push              ||       
+| 8  | Shift             ||       
+| 9  | Sort              ||      
+| 10 | Unshift           ||         
