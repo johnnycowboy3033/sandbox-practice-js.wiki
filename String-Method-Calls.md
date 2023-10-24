@@ -4,7 +4,7 @@
 | 2  | Character Code At      | Result Number     |                
 | 3  | Concatenate            | Result String     |       
 | 4  | From Character Code    | Result String     |           
-| 5  | Length                 | Result String     |            
+| 5  | Length                 | Result Number     |            
 | 6  | Repeat                 | Result String     |          
 | 7  | Slice                  | Result String     |             
 | 8  | Split                  | Result String     |            
