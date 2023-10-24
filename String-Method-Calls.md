@@ -7,7 +7,7 @@
 | 5  | Length                 | Result Number     |            
 | 6  | Repeat                 | Result String     |          
 | 7  | Slice                  | Result String     |             
-| 8  | Split                  | Result String     |            
+| 8  | Split                  | Result Array      |            
 | 9  | Substr                 | Result String     |           
 | 10 | Substring              | Result String     |            
 | 11 | To Lower Case          | Result String     |            
