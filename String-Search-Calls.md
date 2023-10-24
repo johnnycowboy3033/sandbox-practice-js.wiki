@@ -7,4 +7,4 @@
 | 5  | Match                  |  Result String    |    
 | 6  | Replace                |  Result String    |       
 | 7  | Search                 |  Result String    |       
-| 8  | Starts With            |  Result String    |        
+| 8  | Starts With            |  Result Boolean   |        
