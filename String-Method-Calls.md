@@ -9,7 +9,7 @@
 | 7  | Slice                  | Result String     |             
 | 8  | Split                  | Result Array      |            
 | 9  | Substr                 | Result String     |           
-| 10 | Substring              | Result String     |            
+| 10 | Sub String             | Result String     |            
 | 11 | To Lower Case          | Result String     |            
 | 12 | To String              | Result String     |            
 | 13 | To Upper Case          | Result String     |              
