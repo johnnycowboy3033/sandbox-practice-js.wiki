@@ -1,4 +1,4 @@
-Reg Expr    
+**Reg Expr**  
 
 The **exec and test methods** are similar to the **match method**. The only difference is that the match method returns all matches in an array, while with exec and test methods, we need a **looping structure**.
 
