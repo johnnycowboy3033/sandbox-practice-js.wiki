@@ -16,7 +16,7 @@
 # Regular Expressions
 [Object](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Object)            
 [RegExpr Class](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-RegExpr-Class)             
-[Expr Methods](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Expr-Methods)                            
+[RegExpr Methods](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-RegExpr-Methods)                            
 [String Methods](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-String-Methods)                            
 [Modifiers](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Modifiers)                            
 [Groups and Ranges](https://github.com/johnnycowboy3033/sandbox-practice-js/wiki/Regular-Expressions-Groups-and-Ranges)                            
