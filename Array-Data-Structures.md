@@ -1,7 +1,6 @@
 |    | Method Name       | Result Type       |
 | -- | ----------------- | ----------------- |
-| 1  | Entries           | Empty Array       |        
-| 2  | For Each          | Empty Array       |                  
+| 1  | Entries           | Empty Array       |                          
 | 3  | Keys              | Empty Array       |       
 | 4  | Map               | Empty Array       |         
 | 5  | Pop               | Result String     |       
